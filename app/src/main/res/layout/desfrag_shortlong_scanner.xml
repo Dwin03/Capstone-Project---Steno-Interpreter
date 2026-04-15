@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background">
+
+    <ImageButton
+        android:id="@+id/shortScanFlashlightBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="4dp"
+        android:background="@drawable/flashlightbutton"
+        app:layout_constraintEnd_toEndOf="@+id/cameraPreviewView"
+        app:layout_constraintTop_toTopOf="@+id/shandCapBtn" />
+
+    <androidx.camera.view.PreviewView
+        android:id="@+id/cameraPreviewView"
+        android:layout_width="340dp"
+        android:layout_height="353dp"
+        android:layout_marginTop="0dp"
+        android:layout_weight="1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/shandCapBtn"
+        android:layout_width="49dp"
+        android:layout_height="57dp"
+        android:layout_marginTop="42dp"
+        android:text=""
+        android:backgroundTint="@color/verySoftOrange"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/results"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <EditText
+        android:id="@+id/results"
+        android:layout_width="207dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="37dp"
+        android:padding="3dp"
+        android:background="@drawable/textfield_round_corners"
+        android:ems="10"
+        android:textColor="@color/black"
+        android:inputType="text"
+        android:text=""
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/cameraPreviewView" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

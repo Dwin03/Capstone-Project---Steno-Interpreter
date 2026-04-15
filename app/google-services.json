@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "191269616732",
+    "firebase_url": "https://steno-interpreter-20da6-default-rtdb.firebaseio.com",
+    "project_id": "steno-interpreter-20da6",
+    "storage_bucket": "steno-interpreter-20da6.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:191269616732:android:bbef59c2cd1f53f2213a99",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdXaZtnBvuGyiDarGahHy6_HAWgsuHrDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,178 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="500dp">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="@color/verySoftOrange">
+
+            <TextView
+                android:id="@+id/customDialogTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="How to Use the Virtual Machine Shorthand"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Components Description:"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:paddingTop="10dp"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. The Initial Keys are on the left side of the keyboard. (S, T, P, H, K, W, R)"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. The Final Keys are on the right side of the keyboard. (F, P, L, T, D, R, B, G, S, Z)"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine4"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. The Vowels are at the bottom part of the keyboard. (A, O, E, U)"
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine5"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. The Asterisk Button (*) is the mark for deletion."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. The Hold Button (Hold) is for key combinations that require simultaneous release. It collects or records the keys according to the order of their key press."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine7"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6. The Guide Button (Guides) is for displaying the list of key combinations."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Instructions:"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:paddingTop="10dp"
+                android:paddingBottom="8dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine9"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="1. Place your left thumb on the Initial Keys."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="2. Place your right thumb on the Final Keys."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine11"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="3. Press the keys to append their corresponding word to the Text Area."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine12"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="4. Hold the Hold Button, press the keys in the proper order, and release the Hold Button to append the corresponding word based on the order of keys pressed."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine13"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="5. If you make a mistake, press the Asterisk Button (*) to mark the word for deletion."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine14"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="6. If the key combination pressed is not available in the application’s Machine Shorthand Dictionary, the Text Area will display the message: &quot;*No match for the combination pressed*&quot;."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine15"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="7. If you need guidance on key combinations, press the Guide Button to access a table of Machine Shorthand Combinations. You can use the search bar in the table to quickly find a specific word."
+                android:textColor="@color/black"
+                android:textSize="17sp"
+                android:paddingBottom="5dp" />
+
+            <TextView
+                android:id="@+id/vmsInstructionLine16"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="8. The text area automatically scrolls with each new append. You can scroll it manually, but after 3 seconds, it will return to auto-scroll."
+                android:textColor="@color/black"
+                android:textSize="17sp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
+

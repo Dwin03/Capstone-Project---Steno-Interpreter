@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@drawable/background">
+
+    <View
+        android:id="@+id/drawingView"
+        android:layout_width="322dp"
+        android:layout_height="436dp"
+        android:background="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.494"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.47" />
+
+    <Button
+        android:id="@+id/undoButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="44dp"
+        android:layout_marginTop="18dp"
+        android:text="Undo"
+        android:textColor="@color/darkRed"
+        android:backgroundTint="@color/strongLimeGreen"
+        app:layout_constraintEnd_toStartOf="@id/goButton"
+        app:layout_constraintHorizontal_bias="0.054"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/drawingView" />
+
+    <Button
+        android:id="@+id/goButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Go"
+        android:textColor="@color/darkRed"
+        android:backgroundTint="@color/pureLimeGreen"
+        android:layout_marginTop="18dp"
+        android:layout_marginEnd="44dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/drawingView" />
+
+    <EditText
+        android:id="@+id/resultDisplay"
+        android:layout_width="291dp"
+        android:layout_height="36dp"
+        android:layout_marginBottom="23dp"
+        android:background="@drawable/textfield_round_corners"
+        android:ems="10"
+        android:inputType="text"
+        android:textColor="@color/black"
+        android:text=""
+        android:paddingHorizontal="5dp"
+        app:layout_constraintBottom_toTopOf="@+id/drawingView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
